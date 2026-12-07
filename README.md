@@ -1,4 +1,6 @@
-# MorePurpleMoreBetter's D&D 5e (2014) Character Record Sheet
+# Project title: MPMB Character Sheet – Skyraiders of Abarax Edition
+An unofficial adaptation of MPMB's automated D&D 5e (2014) character sheet for the Skyraiders of Abarax campaign setting, featuring native Ethos, ancestry, culture, Callings, and setting-specific mechanics.
+
 This Git contains all document-level JavaScript that is used in the AcroForm PDFs called **MPMB's Character Record Sheet**. Note that you can't create the PDF from just this repository, this is just the JavaScript used at the document-level.
 
 ## 5.5e (2024) Rules
